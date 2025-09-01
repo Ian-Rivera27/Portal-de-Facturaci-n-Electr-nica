@@ -1,0 +1,437 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD0A8A23-B837-406D-B283-03F7D56486D2}|..\\TestAkFacturacionAPI\\TestAkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\testakfacturacionapi\\pruebasrepositorios\\clientemanagementrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\repositories\\clientemanagementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:repositories\\clientemanagementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD0A8A23-B837-406D-B283-03F7D56486D2}|..\\TestAkFacturacionAPI\\TestAkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\testakfacturacionapi\\pruebascontroladores\\clientemanagementcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD0A8A23-B837-406D-B283-03F7D56486D2}|..\\TestAkFacturacionAPI\\TestAkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\testakfacturacionapi\\testakfacturacionapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\akfacturacionapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:akfacturacionapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\models\\sakbillingpdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:models\\sakbillingpdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\akfacturacionapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:akfacturacionapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\contracts\\iusermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:contracts\\iusermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\myclassdiagram.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:myclassdiagram.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\models\\prospecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:models\\prospecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\repositories\\usermanagementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:repositories\\usermanagementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\models\\correo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:models\\correo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\dtos\\serviceresponses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:dtos\\serviceresponses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|c:\\users\\river\\source\\repos\\akfacturacionapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7048A6-B4BE-4F86-93A9-3CE295662578}|AkFacturacionAPI.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Repositories\\AccountRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repositories\\AccountRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Controllers\\UsersControllers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\UsersControllers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Contracts\\IUserAccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Contracts\\IUserAccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\DTOs\\UserSessions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\UserSessions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\DTOs\\LoginDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\LoginDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClienteManagementRepository.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Repositories\\ClienteManagementRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ClienteManagementRepository.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Repositories\\ClienteManagementRepository.cs",
+              "RelativeToolTip": "Repositories\\ClienteManagementRepository.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T08:38:04.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClienteManagementRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\TestAkFacturacionAPI\\PruebasRepositorios\\ClienteManagementRepositoryTests.cs",
+              "RelativeDocumentMoniker": "..\\TestAkFacturacionAPI\\PruebasRepositorios\\ClienteManagementRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\TestAkFacturacionAPI\\PruebasRepositorios\\ClienteManagementRepositoryTests.cs",
+              "RelativeToolTip": "..\\TestAkFacturacionAPI\\PruebasRepositorios\\ClienteManagementRepositoryTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T07:28:59.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "sAkBillingPDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Models\\sAkBillingPDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\sAkBillingPDbContext.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Models\\sAkBillingPDbContext.cs",
+              "RelativeToolTip": "Models\\sAkBillingPDbContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wB0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T08:31:13.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClienteManagementControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\TestAkFacturacionAPI\\PruebasControladores\\ClienteManagementControllerTests.cs",
+              "RelativeDocumentMoniker": "..\\TestAkFacturacionAPI\\PruebasControladores\\ClienteManagementControllerTests.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\TestAkFacturacionAPI\\PruebasControladores\\ClienteManagementControllerTests.cs",
+              "RelativeToolTip": "..\\TestAkFacturacionAPI\\PruebasControladores\\ClienteManagementControllerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T07:27:08.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestAkFacturacionAPI",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\TestAkFacturacionAPI\\TestAkFacturacionAPI.csproj",
+              "RelativeDocumentMoniker": "..\\TestAkFacturacionAPI\\TestAkFacturacionAPI.csproj",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\TestAkFacturacionAPI\\TestAkFacturacionAPI.csproj",
+              "RelativeToolTip": "..\\TestAkFacturacionAPI\\TestAkFacturacionAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-25T07:25:54.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AkFacturacionAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\AkFacturacionAPI.csproj",
+              "RelativeDocumentMoniker": "AkFacturacionAPI.csproj",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\AkFacturacionAPI.csproj",
+              "RelativeToolTip": "AkFacturacionAPI.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBYAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-07-31T03:12:21.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUserManagement.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Contracts\\IUserManagement.cs",
+              "RelativeDocumentMoniker": "Contracts\\IUserManagement.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Contracts\\IUserManagement.cs",
+              "RelativeToolTip": "Contracts\\IUserManagement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T07:21:32.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAwwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T03:26:38.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-07-31T03:28:09.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AkFacturacionAPI.http",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\AkFacturacionAPI.http",
+              "RelativeDocumentMoniker": "AkFacturacionAPI.http",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\AkFacturacionAPI.http",
+              "RelativeToolTip": "AkFacturacionAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2024-11-25T06:35:22.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MyClassDiagram.cd",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\MyClassDiagram.cd",
+              "RelativeDocumentMoniker": "MyClassDiagram.cd",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\MyClassDiagram.cd",
+              "RelativeToolTip": "MyClassDiagram.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2024-11-22T09:15:30.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\DTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\DTOs\\LoginDTO.cs",
+              "RelativeToolTip": "DTOs\\LoginDTO.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T03:15:53.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T03:40:17.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserSessions.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\DTOs\\UserSessions.cs",
+              "RelativeDocumentMoniker": "DTOs\\UserSessions.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\DTOs\\UserSessions.cs",
+              "RelativeToolTip": "DTOs\\UserSessions.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T03:19:23.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Correo.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Models\\Correo.cs",
+              "RelativeDocumentMoniker": "Models\\Correo.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Models\\Correo.cs",
+              "RelativeToolTip": "Models\\Correo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T05:05:13.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T07:25:09.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Prospecto.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Models\\Prospecto.cs",
+              "RelativeDocumentMoniker": "Models\\Prospecto.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Models\\Prospecto.cs",
+              "RelativeToolTip": "Models\\Prospecto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-04T16:03:58.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Repositories\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\AccountRepository.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Repositories\\AccountRepository.cs",
+              "RelativeToolTip": "Repositories\\AccountRepository.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T03:20:57.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ServiceResponses.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\DTOs\\ServiceResponses.cs",
+              "RelativeDocumentMoniker": "DTOs\\ServiceResponses.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\DTOs\\ServiceResponses.cs",
+              "RelativeToolTip": "DTOs\\ServiceResponses.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T03:17:35.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-07-31T03:28:47.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserManagementRepository.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Repositories\\UserManagementRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\UserManagementRepository.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Repositories\\UserManagementRepository.cs",
+              "RelativeToolTip": "Repositories\\UserManagementRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-30T07:30:24.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UsersControllers.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Controllers\\UsersControllers.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersControllers.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Controllers\\UsersControllers.cs",
+              "RelativeToolTip": "Controllers\\UsersControllers.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T03:25:39.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T03:22:46.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUserAccount.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Contracts\\IUserAccount.cs",
+              "RelativeDocumentMoniker": "Contracts\\IUserAccount.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\Contracts\\IUserAccount.cs",
+              "RelativeToolTip": "Contracts\\IUserAccount.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T03:13:49.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\DTOs\\UserDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\river\\source\\repos\\AkFacturacionAPI\\DTOs\\UserDTO.cs",
+              "RelativeToolTip": "DTOs\\UserDTO.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAEBTwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T03:18:22.748Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

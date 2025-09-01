@@ -1,0 +1,865 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="AkFacturacionAPI.DTOs.ArchivoDescargadoDTO" Collapsed="true">
+    <Position X="0.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAgAAAAAAAAAAAAAAAAAAABAAAAAQAAAAACA=</HashCode>
+      <FileName>DTOs\ArchivoDescargadoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.CatalogoSATDTO" Collapsed="true">
+    <Position X="6" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAIQAAAAAAAAAAAAABAAAAAAAgAAAAAABAAAA=</HashCode>
+      <FileName>DTOs\CatalogoSATDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.CatalogoSATDTOCreateOrUpdateDTO" Collapsed="true">
+    <Position X="7.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAAAAAAAAAAAAABAAAAAAAAAAAAAABAAAA=</HashCode>
+      <FileName>DTOs\CatalogoSATDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ClienteDTO" Collapsed="true">
+    <Position X="2.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAASBAAEAAAAQgAAAAAAgAAEAIQAAAAAAAAAAkAAAAA=</HashCode>
+      <FileName>DTOs\ClienteDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ClienteCreateOrUpdateDTO" Collapsed="true">
+    <Position X="0.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQBAAAAAAAQgAAAAAAgAAEAIQAAAAAAAAAAkAAAAA=</HashCode>
+      <FileName>DTOs\ClienteDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.DeleteActivateClienteDTO" Collapsed="true">
+    <Position X="11.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\ClienteDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.PagoComplementoSolicitudDTO" Collapsed="true">
+    <Position X="4.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAABAAAAAAAAAIEIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\ComplementoPagoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ComplementDTO" Collapsed="true">
+    <Position X="7.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\ComplementoPagoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.PaymentDTO" Collapsed="true">
+    <Position X="2.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAQAAAAAAAAAAAAAAACACAAAAAABAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\ComplementoPagoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.RelatedDocumentDTO" Collapsed="true">
+    <Position X="4.25" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAAAAIAAQAAAAAAAACAAAAQAAAEAAAAAAACA=</HashCode>
+      <FileName>DTOs\ComplementoPagoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.FacturaClienteCreateDTO" Collapsed="true">
+    <Position X="2.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAgAAAAAAAAAAAAAAAAAAAAEAAAAAAAAABAgAAAA=</HashCode>
+      <FileName>DTOs\FacturaClienteDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.FacturaClienteRequestDTO" Collapsed="true">
+    <Position X="9.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEAAAAAAAAAAAACAAAEAAAAAAAAAAABAAAAAg=</HashCode>
+      <FileName>DTOs\FacturaClienteDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.FacturaClienteDTO" Collapsed="true">
+    <Position X="4.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEAAAEBQAAAAAAAAIAEABAQAAAAAAgBAAAECA=</HashCode>
+      <FileName>DTOs\FacturaClienteDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.FacturaPagoDTO" Collapsed="true">
+    <Position X="16.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAIAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\FacturaClienteDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.FacturaPagoCreateDTO" Collapsed="true">
+    <Position X="14.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAAAAAAQAAAAAAAAAAAAEAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>DTOs\FacturaClienteDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ParameterDTO" Collapsed="true">
+    <Position X="9.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAEAgAAAAAAAACAQAAAABAAACAAAAAAA=</HashCode>
+      <FileName>DTOs\ParameterDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ParameterCreateOrUpdateDTO" Collapsed="true">
+    <Position X="7.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAEAgAAAAAAAACAQAAAABAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\ParameterDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ParameterUpdateDTO" Collapsed="true">
+    <Position X="14.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\ParameterDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.MenuItemDTO" Collapsed="true">
+    <Position X="2.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAAAAAAAAAQAAIAAAAAAAAAAACAAAQAAACAAEA=</HashCode>
+      <FileName>DTOs\ParameterDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ProspectoDTO" Collapsed="true">
+    <Position X="16.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABACAIAAAAAAAAEAAAAAgMAAAIAAAAAgAAACAgAAAAA=</HashCode>
+      <FileName>DTOs\ProspectoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ProspectoCreateOrUpdateDTO" Collapsed="true">
+    <Position X="14.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAIAAAAAAAAAAAAAAgMAAAIAAAAAAAAAAAgAAAAA=</HashCode>
+      <FileName>DTOs\ProspectoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.RegimenFiscalDTO" Collapsed="true">
+    <Position X="7.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAQAACAAAAAAAAAABAAAAAAAgAAAAAAAAAgA=</HashCode>
+      <FileName>DTOs\RegimenFiscalDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.RegimenFiscalUpdateOrCreateDTO" Collapsed="true">
+    <Position X="13" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAQAACAAAAAAAAAABAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\RegimenFiscalDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.RegimenFiscalUsoCFDiDTO" Collapsed="true">
+    <Position X="0.75" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAACAQAACAAAAAAAAAAEJAgAAAAAACAAgA=</HashCode>
+      <FileName>DTOs\RegimenFiscalUsoCFDiDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.RegimenFiscalUsoCFDiCreateOrUpdateDTO" Collapsed="true">
+    <Position X="16.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAACAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\RegimenFiscalUsoCFDiDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.RegimenFiscalUsoCFDiUpdateDTO" Collapsed="true">
+    <Position X="2.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAACAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\RegimenFiscalUsoCFDiDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.RolePermissionCreateOrUpdateDTO" Collapsed="true">
+    <Position X="9.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAEAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\RolePermissionDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.PermissionCreateOrUpdateDTO" Collapsed="true">
+    <Position X="7.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAIAAAAAA=</HashCode>
+      <FileName>DTOs\RolePermissionDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.UserTypeWithPermissionsDTO" Collapsed="true">
+    <Position X="2.5" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgEEAAAIAAAAA=</HashCode>
+      <FileName>DTOs\RolePermissionDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.PermissionDTO" Collapsed="true">
+    <Position X="9.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAIAAAAAA=</HashCode>
+      <FileName>DTOs\RolePermissionDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.UserPermissionDTO" Collapsed="true">
+    <Position X="14.75" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAA=</HashCode>
+      <FileName>DTOs\RolePermissionDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ServiceResponses" Collapsed="true">
+    <Position X="13" Y="7.5" Width="1.5" />
+    <NestedTypes>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.GeneralResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.ClienteListResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.FacturaListResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.FacturaClienteListResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.RegimenFiscalUsoCFDiListResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.CatalogoSATListResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.ParameterResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.FacturaPagoListResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.UserListResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.ProspectoListResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.RegimenFiscalListResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.UserTypeListResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.UsosCFDiListResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="AkFacturacionAPI.DTOs.ServiceResponses.LoginResponse" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>DTOs\ServiceResponses.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\ServiceResponses.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.TimbradoSolicitudDTO" Collapsed="true">
+    <Position X="6" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEBAAAAAAAAiAAAAAAAAAAAQAIEIAAAAAAAAAAAACE=</HashCode>
+      <FileName>DTOs\TimbradoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.IssuerDTO" Collapsed="true">
+    <Position X="2.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABAAAAAAAAAAAAACAAAQAEAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\TimbradoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ReceiverDTO" Collapsed="true">
+    <Position X="4.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABAAAAAAAAAAAAACAAAQAEAAAAQAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\TimbradoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ItemDTO" Collapsed="true">
+    <Position X="4.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IBAAAAAAAAAkAAAAIAAAAAIAAAAAQAAAAAAAggAAoAA=</HashCode>
+      <FileName>DTOs\TimbradoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.TaxDTO" Collapsed="true">
+    <Position X="16.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAgAAAAAAAAAAAAAQAAAABQAAAAAAAAAAAQAA=</HashCode>
+      <FileName>DTOs\TimbradoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.TimbradoRespuestaDTO" Collapsed="true">
+    <Position X="4.25" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAEAAACAAAABAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\TimbradoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.TimbradoComplementDTO" Collapsed="true">
+    <Position X="2.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\TimbradoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.TaxStampDTO" Collapsed="true">
+    <Position X="0.75" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\TimbradoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.CancelacionRespuestaDTO" Collapsed="true">
+    <Position X="2.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAEAAAAAAAQAAAAAAAAQAAAAAAAAAAgAAAAQAA=</HashCode>
+      <FileName>DTOs\TimbradoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.CfdiDTO" Collapsed="true">
+    <Position X="13" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAADBAAEAAAEAAAQEAAAAAAAAAIAQAABAQAAAAAQCCE=</HashCode>
+      <FileName>DTOs\TimbradoDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.LoginDTO" Collapsed="true">
+    <Position X="13" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\UserDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.UserDTO" Collapsed="true">
+    <Position X="9.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAACAAAAAAAAAggQAAAAAAAAAAgAAAAQABAAA=</HashCode>
+      <FileName>DTOs\UserDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.UserRegisterDTO" Collapsed="true">
+    <Position X="16.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAAggQAAAAAAAAACgAAAAQABIAA=</HashCode>
+      <FileName>DTOs\UserDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.UserSession" Collapsed="true">
+    <Position X="0.75" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAACAAAAAAEAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\UserDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.UserUpdateDTO" Collapsed="true">
+    <Position X="4.25" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAggQAAAIAAAAAAgAAAAQABAAA=</HashCode>
+      <FileName>DTOs\UserDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.PasswordRecoveryRequestDTO" Collapsed="true">
+    <Position X="0.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\UserDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.ChangePasswordDTO" Collapsed="true">
+    <Position X="14.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAFAAAAgAAAAAAAAAAAABAAAAAAA=</HashCode>
+      <FileName>DTOs\UserDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.UsoCDFiDTO" Collapsed="true">
+    <Position X="7.75" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAAAAAAAAAAAAABAAAAAAAgAAAAAAAAAgA=</HashCode>
+      <FileName>DTOs\UsoCDFiDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.DTOs.UsoCDFiCreateorUpdateDTO" Collapsed="true">
+    <Position X="6" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\UsoCDFiDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Filters.MailSettings" Collapsed="true">
+    <Position X="0.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\MailSettings.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Filters.SmtpSettings" Collapsed="true">
+    <Position X="14.75" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAAAAACAAAAAAAAAAACAAACAACAQABAAAAAAA=</HashCode>
+      <FileName>DTOs\MailSettings.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Filters.PermissionAttribute" Collapsed="true">
+    <Position X="6" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Filters\PermissionAttribute.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Filters.PermissionFilter" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="11.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAACAAAABAAAAAAAAAAAAAACAAAAAAAAAA=</HashCode>
+      <FileName>Filters\PermissionAttribute.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.CatalogoSat" Collapsed="true">
+    <Position X="4.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAIQAAAAAAAAAAAAABAAAAAAAgAAAAAABAAAA=</HashCode>
+      <FileName>Models\CatalogoSat.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.Cliente" Collapsed="true">
+    <Position X="16.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAASBAAEAAAgQgAAAAAAgAAEAIQAAAAAAAAAAkAAAAA=</HashCode>
+      <FileName>Models\Cliente.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.Correo" Collapsed="true">
+    <Position X="9.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAECIAAAgAAAAAAAAAAAAAAAAAAAAAAFABIAAAAAAAA=</HashCode>
+      <FileName>Models\Correo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.DetallesCfdi" Collapsed="true">
+    <Position X="13" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAACAAkAEAQAAAEQAAAAAAAAAAAAAAAAAAAAAAAAACA=</HashCode>
+      <FileName>Models\DetallesCfdi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.FacturaCliente" Collapsed="true">
+    <Position X="0.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEACAgQEAAAEAEAEAAAAAAAAEAFAQACACAAgBAAAACA=</HashCode>
+      <FileName>Models\FacturaCliente.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.FacturasPago" Collapsed="true">
+    <Position X="0.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAADAIAAAAAAAQAAAAAAAAEAAAEAAAAgAAAAAAAAAAA=</HashCode>
+      <FileName>Models\FacturasPago.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.LogActividad" Collapsed="true">
+    <Position X="9.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgBCAAAAAAAgAAIAAAEAAAABAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Models\LogActividad.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.LogError" Collapsed="true">
+    <Position X="11.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgACgAAAAAAgIAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>Models\LogError.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.LogIngreso" Collapsed="true">
+    <Position X="14.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAQCAAAABEAAAAAAAAAAAAAAAAAAAAQAAAAAAAA=</HashCode>
+      <FileName>Models\LogIngreso.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.Pantalla" Collapsed="true">
+    <Position X="6" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABCAAAAAAAAAAABAAAAAAAAAAAAAAAgAAQAAACAAEI=</HashCode>
+      <FileName>Models\Pantalla.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.Parametro" Collapsed="true">
+    <Position X="16.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAEAgAAAAAAAACAQAAAABAAACAAAAAAA=</HashCode>
+      <FileName>Models\Parametro.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.Permiso" Collapsed="true">
+    <Position X="4.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACIAAAAAAAAAAAAAAgAAAAAAAAAAAAAgAAgIAAAAA=</HashCode>
+      <FileName>Models\Permiso.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.Prospecto" Collapsed="true">
+    <Position X="13" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABACAIAAAAAAAAEAAAAAgMAAAIAAAAAgAAACAgAAAAA=</HashCode>
+      <FileName>Models\Prospecto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.RegimenFiscal" Collapsed="true">
+    <Position X="6" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACEAAAAQAACAAAAAAAAAABgAAAAAAgAAAAAAAAAAA=</HashCode>
+      <FileName>Models\RegimenFiscal.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.RegimenFiscalUsoCfdi" Collapsed="true">
+    <Position X="14.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAACAAAAAAAAAAAAAAAAAAAAEAAgAABAAAAAAAA=</HashCode>
+      <FileName>Models\RegimenFiscalUsoCfdi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.sAkBillingPDbContext" Collapsed="true">
+    <Position X="11.25" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAwAAAAAAAgAAAAsAABGAAECAbAgAAAhgI=</HashCode>
+      <FileName>Models\sAkBillingPDbContext.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.TipoUsuario" Collapsed="true">
+    <Position X="7.75" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAAAAAAAgAEAAAAAAAgI=</HashCode>
+      <FileName>Models\TipoUsuario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.UsoCfdi" Collapsed="true">
+    <Position X="9.5" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAQAAAAAAAAAAAAABgAAAAAAgAAAAAAAAAAA=</HashCode>
+      <FileName>Models\UsoCfdi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Models.Usuario" Collapsed="true">
+    <Position X="14.75" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAQAAgAAAAAIAgAAggAAgAIAAARAgAACABYABgAA=</HashCode>
+      <FileName>Models\Usuario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.CatalogoSATManagementRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="11.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAABFAQAAAQCAAEAEAAAAAACAAAAAAAAAA=</HashCode>
+      <FileName>Repositories\CatalogoSATManagementRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.ClienteManagementRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="6" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAACAAIAABAAQAAAAAAAAAAAAAAAAAIAAAAAAAAI=</HashCode>
+      <FileName>Repositories\ClienteManagementRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.FacturaClienteManagementRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="7.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgEAAAAAQBAIFAAQAAAIAAQAIQAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Repositories\FacturaClienteManagementRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.FacturaManagementRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="13" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAARAAEBAABAEAABAgAAAAAAAIAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Repositories\FacturaManagementRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.JwtAccountRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="7.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQIAAAAAFAABAAQCAAAAAAQAAABAAAAAAAQAAAAAAA=</HashCode>
+      <FileName>Repositories\JwtAccountRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.LogManagement" Collapsed="true">
+    <Position X="16.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACABAAABAABAAAAAAAAAIACAAAAAgAAAAAAAAAAEA=</HashCode>
+      <FileName>Repositories\LogManagement.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.ParameterManagementRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="13" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAhAAQAAAAAAAAAAAASAAAAAAAgAAAAAA=</HashCode>
+      <FileName>Repositories\ParameterManagementRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.ProspectoManagementRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="2.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAIAQAABAAQAAAAgAAAAAAQAAAAAAAAEAAAAAA=</HashCode>
+      <FileName>Repositories\ProspectoManagementRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.DiscountConfig" Collapsed="true">
+    <Position X="14.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABAAAAAAAAAAAIAAAAAAAAAAAgAAAAAgAAA=</HashCode>
+      <FileName>Repositories\ProspectoManagementRepository.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.RegimenFiscalManagementRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="11.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACIAAAAAAAAABAAQAAAAAAACAAAAAAAAAAAAAAAIAAA=</HashCode>
+      <FileName>Repositories\RegimenFiscalManagementRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.RoleManagementRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="7.75" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAAAABADBAAQAAAAAAAAAAAAAAAAAAgAAAAEAAA=</HashCode>
+      <FileName>Repositories\RoleManagementRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.UserManagementRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="13" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAhAAQCAAAAAAQAQAAAAAAAAAAAACACAA=</HashCode>
+      <FileName>Repositories\UserManagementRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.Utilities" Collapsed="true">
+    <Position X="16.5" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Repositories\UserManagementRepository.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Repositories.UsosCFDiManagementRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="13" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABAQQAAAAAAAAAAIIAAAAAAAAAAAABAA=</HashCode>
+      <FileName>Repositories\UsosCFDiManagementRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="EmailService" Collapsed="true">
+    <Position X="16.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQQAAAAA=</HashCode>
+      <FileName>Repositories\EmailService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ClienteManagementController" Collapsed="true">
+    <Position X="4.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAACAAAAAAAAAAAAAAAAAIAAAAAAAAIAAAAAACAA=</HashCode>
+      <FileName>Controllers\ClienteManagementController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Controllers.CatalogoSATManagementController" Collapsed="true">
+    <Position X="9.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAAAFAAAIAQCAAEAEAAAAAACAAAAAAAAAA=</HashCode>
+      <FileName>Controllers\CatalogoSATManagementController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Controllers.FacturaClienteManagementController" Collapsed="true">
+    <Position X="6" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAABAIEAAAEAAIAAAAIQAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Controllers\FacturaClienteManagementController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Controllers.FacturaController" Collapsed="true">
+    <Position X="11.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAAAAAAACAAAAAAAAAAAAAAgAABAAAAAAIAAAA=</HashCode>
+      <FileName>Controllers\FacturaController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Controllers.JwtAccountController" Collapsed="true">
+    <Position X="6" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAAAAAAAAAAAAAAAAAABAAAAAAAQAAAAAAA=</HashCode>
+      <FileName>Controllers\JwtAccountController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Controllers.ParameterManagementController" Collapsed="true">
+    <Position X="11.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAgAAQCAAAAAAAAAAAQAAAAAAAgAAAAAA=</HashCode>
+      <FileName>Controllers\ParameterManagementController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Controllers.ProspectoManagementController" Collapsed="true">
+    <Position X="0.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAAAAAAAAAAgAAAAAAQBAAAAAAAEAAAAAA=</HashCode>
+      <FileName>Controllers\ProspectoManagementController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Controllers.RegimenFiscalManagementController" Collapsed="true">
+    <Position X="9.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACIAAAAAAAAAAAAAAAAACAACAAAAAAAAAAAAAAAIAAA=</HashCode>
+      <FileName>Controllers\RegimenFiscalManagementController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Controllers.RoleManagementController" Collapsed="true">
+    <Position X="6" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAABAAABAAAAAAAAAAAAAAgAAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>Controllers\RoleManagementController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Controllers.UserManagementController" Collapsed="true">
+    <Position X="11.25" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAAAAAAAAAAgAAAAAAAAAAAAQAAAAAAAAAAAAIACAI=</HashCode>
+      <FileName>Controllers\UserManagementController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkFacturacionAPI.Controllers.UsosCFDiManagementController" Collapsed="true">
+    <Position X="11.25" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAAAAAAAQAAAAAAAAAAAIIAAAAAAAAAAAABAA=</HashCode>
+      <FileName>Controllers\UsosCFDiManagementController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="AkFacturacionAPI.Contracts.ICatalogoSATManagement" Collapsed="true">
+    <Position X="0.75" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAAAFAAAAAQCAAEAEAAAAAACAAAAAAAAAA=</HashCode>
+      <FileName>Contracts\ICatalogoSATManagement.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="AkFacturacionAPI.Contracts.IClienteManagement" Collapsed="true">
+    <Position X="2.5" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAACAAIAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Contracts\IClienteManagement.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="AkFacturacionAPI.Contracts.IFacturaClienteManagement" Collapsed="true">
+    <Position X="4.25" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAABAIEAAAAAAIAAAAIQAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Contracts\IFacturaClienteManagement.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="AkFacturacionAPI.Contracts.IFacturaService" Collapsed="true">
+    <Position X="6" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAAAAAAAAEAAAAgAAAAAAAIAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Contracts\IFacturaService.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="AkFacturacionAPI.Contracts.IJwtAccount" Collapsed="true">
+    <Position X="7.75" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAQAAAAAAA=</HashCode>
+      <FileName>Contracts\IJwtAccount.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="AkFacturacionAPI.Contracts.IParameterManagement" Collapsed="true">
+    <Position X="9.5" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAgAAQAAAAAAAAAAAASAAAAAAAgAAAAAA=</HashCode>
+      <FileName>Contracts\IParameterManagement.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="AkFacturacionAPI.Contracts.IProspectoManagement" Collapsed="true">
+    <Position X="11.25" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAAAAAAAAAAgAAAAAAQAAAAAAAAEAAAAAA=</HashCode>
+      <FileName>Contracts\IProspectoManagement.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="AkFacturacionAPI.Contracts.IRegimenFiscalManagement" Collapsed="true">
+    <Position X="13" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACIAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAIAAA=</HashCode>
+      <FileName>Contracts\IRegimenFiscalManagement.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="AkFacturacionAPI.Contracts.IRoleManagement" Collapsed="true">
+    <Position X="14.75" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAAAAAADAAAAAAAAAAAAAAAAAAAAAAgAAAAEAAA=</HashCode>
+      <FileName>Contracts\IRoleManagement.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="AkFacturacionAPI.Contracts.IUserManagement" Collapsed="true">
+    <Position X="16.5" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAgAAAAAAAAAAAAQAAAAAAAAAAAACACAA=</HashCode>
+      <FileName>Contracts\IUserManagement.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="AkFacturacionAPI.Contracts.IUsosCFDiManagement" Collapsed="true">
+    <Position X="0.75" Y="11.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAAAAAAAAAAAIIAAAAAAAAAAAABAA=</HashCode>
+      <FileName>Contracts\IUsosCFDiManagement.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
